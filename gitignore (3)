@@ -1,0 +1,22 @@
+# Build output
+target/
+*.class
+*.log
+
+# IntelliJ
+.idea/
+*.iml
+*.iws
+*.ipr
+out/
+
+# Other editors
+.vscode/
+.classpath
+.project
+.settings/
+
+# OS and secrets
+.DS_Store
+Thumbs.db
+.env
